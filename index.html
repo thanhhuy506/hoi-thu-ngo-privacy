@@ -1,69 +1,176 @@
 <!DOCTYPE html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Goofy Gang – Privacy Policy</title>
+<title>Privacy Policy – Goofy Gang</title>
+<meta name="description" content="Privacy Policy for the Goofy Gang mobile game on Android and iOS.">
 <style>
-  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; color: #1d2330; background: #fff; }
-  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
-  h2 { font-size: 1.2rem; margin-top: 2rem; }
-  .meta { color: #5b6475; margin-top: 0; }
-  a { color: #1a5fd0; }
-  @media (prefers-color-scheme: dark) { body { background: #10141c; color: #e3e8f2; } .meta { color: #98a2b5; } a { color: #7fb0ff; } }
+  :root {
+    --bg: #f6f7fb; --card: #ffffff; --text: #1d2330; --muted: #5b6475;
+    --accent: #ff8a3d; --link: #1a5fd0; --border: #e4e7ef; --soft: #fff4ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1118; --card: #151b26; --text: #e3e8f2; --muted: #98a2b5;
+            --accent: #ffa264; --link: #7fb0ff; --border: #263043; --soft: #2a2018; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  header { background: linear-gradient(135deg, #ff8a3d, #ff5f7e); color: #fff; padding: 56px 20px 72px; text-align: center; }
+  header .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; opacity: .9; margin: 0 0 8px; }
+  header h1 { margin: 0; font-size: 2.2rem; line-height: 1.2; }
+  header .meta { margin: 12px 0 0; opacity: .92; font-size: .95rem; }
+  main { max-width: 820px; margin: -40px auto 0; padding: 0 16px 64px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+          padding: 36px 40px; box-shadow: 0 10px 30px rgba(20, 30, 60, .06); }
+  .summary { background: var(--soft); border-left: 4px solid var(--accent); border-radius: 10px; padding: 16px 20px; margin: 0 0 28px; }
+  .summary h2 { margin: 0 0 6px; font-size: 1rem; border: 0; padding: 0; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  nav.toc { border: 1px solid var(--border); border-radius: 10px; padding: 14px 20px; margin: 0 0 8px; }
+  nav.toc strong { display: block; margin-bottom: 6px; font-size: .9rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 32px; }
+  nav.toc li { margin: 2px 0; }
+  h2 { font-size: 1.3rem; margin: 40px 0 12px; padding-top: 8px; border-top: 1px solid var(--border); scroll-margin-top: 16px; }
+  h3 { font-size: 1.05rem; margin: 22px 0 8px; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; }
+  .contact { background: var(--soft); border-radius: 10px; padding: 16px 20px; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 28px; }
+  @media (max-width: 640px) {
+    header h1 { font-size: 1.7rem; }
+    .card { padding: 24px 20px; }
+    nav.toc ol { columns: 1; }
+    table, thead, tbody, tr, th, td { display: block; }
+    thead { display: none; }
+    td { border: 0; padding: 4px 0; }
+    tr { border-bottom: 1px solid var(--border); padding: 10px 0; }
+    td:first-child { font-weight: 600; }
+  }
 </style>
 </head>
 <body>
 
-<section id="en">
-<h1>Goofy Gang – Privacy Policy</h1>
-<p class="meta">Effective date: 7 December 2026</p>
+<header>
+  <p class="eyebrow">Goofy Gang</p>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: December 7, 2026 · Last updated: December 7, 2026</p>
+</header>
 
-<p>This policy explains what information the Goofy Gang memory game ("Goofy Gang", "the app", "we") handles on Android and iOS, and the choices you have. Goofy Gang is made by an independent developer.</p>
+<main>
+<article class="card">
 
-<h2>Summary</h2>
-<ul>
-  <li>Goofy Gang has no accounts and no sign-in. You can play offline.</li>
-  <li>Your settings, progress and collection are stored only on your device. We do not receive them.</li>
-  <li>When your device is online, the app shows ads from Google AdMob. The app requests non-personalised ads only and does not use Apple's IDFA.</li>
-  <li>Goofy Gang has no in-app purchases.</li>
-</ul>
+  <div class="summary">
+    <h2>At a glance</h2>
+    <ul>
+      <li>No accounts, no sign-in, and no personal information collected by us.</li>
+      <li>Your game data stays on your device.</li>
+      <li>Ads are provided by Google AdMob and are <strong>non-personalized only</strong>.</li>
+      <li>We do not use Apple's IDFA or request tracking permission on iOS.</li>
+      <li>No in-app purchases.</li>
+      <li>The App is not directed at children.</li>
+    </ul>
+  </div>
 
-<h2>Information stored on your device</h2>
-<p>Goofy Gang saves the following on your device only: game settings (such as language, music, sound and haptics), your progress and collection, and small counters that limit how often ads appear. This data is never sent to us. Deleting the app removes all of it.</p>
+  <nav class="toc" aria-label="Contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#collect">Information we collect</a></li>
+      <li><a href="#advertising">Advertising</a></li>
+      <li><a href="#consent">Consent and privacy choices</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#sharing">Data sharing</a></li>
+      <li><a href="#retention">Data retention and security</a></li>
+      <li><a href="#rights">Your rights (GDPR and CCPA)</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
 
-<h2>Advertising (Google AdMob)</h2>
-<p>Goofy Gang shows full-screen ads between boards and optional rewarded ads that you choose to watch for extra turns. Ads are provided by Google AdMob, a service of Google LLC (or Google Ireland Limited for users in the EEA, UK and Switzerland). The app asks AdMob for non-personalised ads only, limited to general-audience (G-rated) content. Even for non-personalised ads, the Google Mobile Ads SDK in the app may collect and process, for example:</p>
-<ul>
-  <li>the Android Advertising ID or app-set identifiers (on iOS, the app does not request or use the IDFA);</li>
-  <li>IP address and approximate location derived from it;</li>
-  <li>device and app information (model, operating system, language, app version);</li>
-  <li>ad interactions (ads viewed or tapped) and diagnostic data such as crashes and performance.</li>
-</ul>
-<p>Google uses this data to deliver and measure ads, limit how often they appear, and prevent fraud. We do not receive your personal information from Google; we see only aggregated ad reports. Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <h2 id="introduction">1. Introduction</h2>
+  <p>This Privacy Policy explains how the Goofy Gang mobile game ("Goofy Gang", "the App", "we", "us" or "our") handles information when you use the App on Android or iOS. Goofy Gang is developed and published by an independent developer.</p>
+  <p>By using the App, you agree to the practices described in this policy. If you do not agree, please do not use the App.</p>
 
-<h2>Your privacy choices</h2>
-<ul>
-  <li><strong>EEA, UK and Switzerland:</strong> the app asks for your consent using Google's User Messaging Platform (a certified consent management platform) before ads are requested. You can change your choice at any time from <em>Settings → Ad privacy options</em>.</li>
-  <li><strong>United States:</strong> where state privacy laws apply, you can opt out of the sale or sharing of personal information from <em>Settings → Ad privacy options</em> when this option is shown.</li>
-  <li><strong>iOS:</strong> the app does not show Apple's App Tracking Transparency prompt and does not access the IDFA. Ads are never personalised with it.</li>
-  <li><strong>Android:</strong> you can reset or delete your advertising ID, or opt out of ad personalisation, in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads).</li>
-  <li>To play with no ads and no ad-related data collection, turn off your device's internet connection. The game works fully offline.</li>
-</ul>
+  <h2 id="collect">2. Information we collect</h2>
+  <h3>Information you provide</h3>
+  <p>None. The App has no registration, accounts, chat or social features, and it never asks for your name, email address, phone number or any other contact details.</p>
+  <h3>Information stored on your device</h3>
+  <p>To make the game work, the App saves the following data <strong>locally on your device only</strong>:</p>
+  <ul>
+    <li>Game settings, such as language, music, sound effects and haptics.</li>
+    <li>Game progress and your character collection.</li>
+    <li>Small counters that limit how often ads appear (for example, how many rewarded ads you have watched today).</li>
+  </ul>
+  <p>This data is never transmitted to us. We do not operate any servers that collect player data.</p>
+  <h3>Device permissions</h3>
+  <p>The App does not access your camera, microphone, contacts, photos, precise location or files.</p>
 
-<h2>Children</h2>
-<p>Goofy Gang is intended for players aged 13 and older and is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, contact us and we will help remove it.</p>
+  <h2 id="advertising">3. Advertising</h2>
+  <p>The App is free to play and is supported by advertising. It shows full-screen ads between game boards and optional rewarded ads that you may choose to watch in exchange for extra turns.</p>
+  <p>Ads are served by <strong>Google AdMob</strong>, a service provided by Google LLC (or Google Ireland Limited for users in the European Economic Area, the United Kingdom and Switzerland).</p>
+  <h3>Non-personalized ads only</h3>
+  <p>Every ad request made by the App asks Google for <strong>non-personalized ads</strong>. These ads are selected using contextual information, such as your approximate location and the App itself, rather than your browsing history or interests. Ad content is also restricted to the general-audience (G) rating.</p>
+  <h3>Information processed by Google</h3>
+  <p>Even when serving non-personalized ads, the Google Mobile Ads SDK may collect and process limited information for purposes such as frequency capping, aggregated ad reporting and fraud prevention:</p>
+  <table>
+    <thead><tr><th>Category</th><th>Examples</th></tr></thead>
+    <tbody>
+      <tr><td>Device identifiers</td><td>Android Advertising ID, app set ID. On iOS, the App does not request or use the IDFA.</td></tr>
+      <tr><td>Network information</td><td>IP address and approximate (city-level) location derived from it.</td></tr>
+      <tr><td>Device and app information</td><td>Device model, operating system, language, App version.</td></tr>
+      <tr><td>Ad interactions</td><td>Ads displayed or tapped, and diagnostic data such as crashes and performance.</td></tr>
+    </tbody>
+  </table>
+  <p>We do not receive this information from Google in a form that identifies you; we see only aggregated reports. For details, see <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<h2>Data sharing, security and retention</h2>
-<p>We do not sell personal information and we do not collect any on our own servers. Data on your device stays there until you delete the app. Data collected by Google is kept according to Google's own retention policies.</p>
+  <h2 id="consent">4. Consent and privacy choices</h2>
+  <ul>
+    <li><strong>EEA, United Kingdom and Switzerland:</strong> before any ad is requested, the App asks for your consent using Google's User Messaging Platform (UMP), a Google-certified consent management platform. You can review or change your choice at any time in <em>Settings → Ad privacy options</em>.</li>
+    <li><strong>United States:</strong> where state privacy laws apply, you can opt out of the sale or sharing of personal information through <em>Settings → Ad privacy options</em> when this option is shown.</li>
+    <li><strong>iOS:</strong> the App does not display Apple's App Tracking Transparency prompt and does not access the IDFA.</li>
+    <li><strong>Android:</strong> you can reset or delete your advertising ID in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads).</li>
+    <li><strong>Offline play:</strong> the game is fully playable without an internet connection. When your device is offline, no ads are loaded and no ad-related data is collected.</li>
+  </ul>
 
-<h2>Your rights</h2>
-<p>Depending on where you live (for example under the GDPR or US state laws), you may have rights to access, correct, delete or object to the use of your personal information. Because we do not hold personal data about you, most requests are handled through the privacy choices above and through Google's controls at <a href="https://myadcenter.google.com">My Ad Center</a>. You may also contact us, or your local data protection authority.</p>
+  <h2 id="children">5. Children's privacy</h2>
+  <p>The App is <strong>not directed at children</strong>. It is designed for a general audience and is not intended for use by children under the age of 13, or under 16 in the European Economic Area, the United Kingdom and Switzerland (or the equivalent minimum age in your country).</p>
+  <p>We do not knowingly collect, use or disclose personal information from children, and the App does not ask any user for personal information. The App is not configured as child-directed for advertising purposes.</p>
+  <p>If you are a parent or guardian and believe that your child has used the App and that personal information about them may have been collected, please <a href="#contact">contact us</a>. We will take appropriate steps, including working with Google where relevant, to have that information deleted.</p>
 
-<h2>Changes to this policy</h2>
-<p>If we change how the app handles information, we will update this page and its effective date.</p>
+  <h2 id="sharing">6. Data sharing</h2>
+  <p>We do not sell, rent or trade personal information. The only third party that processes data through the App is Google AdMob, as described in <a href="#advertising">Section 3</a>. We may disclose information if required by law.</p>
 
-<h2>Contact</h2>
-<p>Questions about this policy: <a href="mailto:thanhhuy506@gmail.com">thanhhuy506@gmail.com</a></p>
-</section>
+  <h2 id="retention">7. Data retention and security</h2>
+  <p>Game data stored on your device remains there until you uninstall the App, which removes it permanently. We do not hold copies of it. Information processed by Google is retained according to Google's own retention policies. Data exchanged between the App and Google's ad services is encrypted in transit.</p>
 
-</body></html>
+  <h2 id="rights">8. Your rights (GDPR and CCPA)</h2>
+  <p>Depending on where you live, you may have the right to:</p>
+  <ul>
+    <li>access, correct or delete personal information about you;</li>
+    <li>object to or restrict certain processing, and withdraw consent at any time;</li>
+    <li>request data portability;</li>
+    <li>opt out of the sale or sharing of personal information (California and other US states);</li>
+    <li>lodge a complaint with your local data protection authority.</li>
+  </ul>
+  <p>Because we do not collect or store personal information about you, most requests can be handled through the in-app privacy options described above and through Google's controls at <a href="https://myadcenter.google.com">My Ad Center</a>. You may also <a href="#contact">contact us</a>, and we will respond within the time required by applicable law. We will not discriminate against you for exercising your rights.</p>
+
+  <h2 id="changes">9. Changes to this policy</h2>
+  <p>We may update this Privacy Policy from time to time, for example when the App's features or legal requirements change. Any changes will be posted on this page with an updated "Last updated" date. Continued use of the App after changes take effect means you accept the revised policy.</p>
+
+  <h2 id="contact">10. Contact us</h2>
+  <div class="contact">
+    <p style="margin:0">If you have any questions, requests or concerns about this Privacy Policy, please contact us at:<br>
+    <strong>Email:</strong> <a href="mailto:thanhhuy506@gmail.com">thanhhuy506@gmail.com</a></p>
+  </div>
+
+</article>
+<footer>© 2026 Goofy Gang. All rights reserved.</footer>
+</main>
+
+</body>
+</html>
